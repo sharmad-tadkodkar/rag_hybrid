@@ -1,0 +1,4 @@
+Summarize what topics and documents are covered in this knowledge base based on the following sample chunks. Be brief (2-3 sentences).
+
+Chunks:
+{chunks}

@@ -1,0 +1,9 @@
+Context excerpts from the knowledge base:
+
+{context}
+
+---
+
+Question: {question}
+
+Answer the question based solely on the context above. Cite relevant excerpts using their reference numbers [1], [2], etc.

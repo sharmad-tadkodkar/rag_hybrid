@@ -1,0 +1,18 @@
+.DS_Store
+.env
+.venv
+__pycache__
+*.pyc
+chroma_data
+
+# Node / frontend
+node_modules
+dist
+*.log
+
+# Runtime artifacts
+backend/uploads
+*.tmp
+
+# Claude Code per-user settings (project-shared settings are not in this dir)
+.claude/settings.local.json
